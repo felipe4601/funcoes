@@ -53,16 +53,18 @@ public class Main {
 
     // Função exercício 11
     public static boolean ehPalindromo(String palavra){
+        Scanner entrada = new Scanner(System.in);
+        String palavra = entrada.nextLine();
+
+
         char[] vetorPalavra = palavra.toCharArray();
-        int tamPalavra = vetorPalavra.length;
-        // palavra invertida
-        String [] vetorPalavraInvertida = new String[tamPalavra];
-        for(int i = tamPalavra-1; i == 0; i--){
-            vetorPalavraInvertida[i] = String.valueOf(vetorPalavra[i]);
+
+        int inverter = vetorPalavra.length-1;
+        char [] vetorPalavraInvertida = new char[vetorPalavra.length];
+        for(int i = 0; i < vetorPalavra.length;i++){
+            vetorPalavraInvertida[inverter] = vetorPalavra[i];
+            inverter--;
         }
-        String palavraInvertida = Arrays.toString(vetorPalavraInvertida);
-        return  palavraInvertida.equals(palavra);
-    }
 
     // Função exercício 12
 
